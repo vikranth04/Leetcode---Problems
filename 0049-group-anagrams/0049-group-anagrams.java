@@ -5,8 +5,9 @@ class Solution {
             char[] ch= s.toCharArray();
             Arrays.sort(ch);
             String k=new String(ch);
-            if(!map.containsKey(k)) map.put(k,new ArrayList<>());
-                map.get(k).add(s);
+            if(!map.containsKey(k)) 
+                map.put(k,new ArrayList<>());
+            map.get(k).add(s);
         }
         return new ArrayList<>(map.values());
     }
