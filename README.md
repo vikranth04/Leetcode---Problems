@@ -45,12 +45,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/vikranth04/Leetcode---Problems/tree/master/0242-valid-anagram) |
 | [0525-contiguous-array](https://github.com/vikranth04/Leetcode---Problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/vikranth04/Leetcode---Problems/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/vikranth04/Leetcode---Problems/tree/master/0567-permutation-in-string) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/vikranth04/Leetcode---Problems/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 ## String
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/vikranth04/Leetcode---Problems/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/vikranth04/Leetcode---Problems/tree/master/0242-valid-anagram) |
+| [0567-permutation-in-string](https://github.com/vikranth04/Leetcode---Problems/tree/master/0567-permutation-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/vikranth04/Leetcode---Problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Sorting
 |  |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/vikranth04/Leetcode---Problems/tree/master/0219-contains-duplicate-ii) |
+| [0567-permutation-in-string](https://github.com/vikranth04/Leetcode---Problems/tree/master/0567-permutation-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/vikranth04/Leetcode---Problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/vikranth04/Leetcode---Problems/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 ## Binary Search
@@ -95,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/vikranth04/Leetcode---Problems/tree/master/0011-container-with-most-water) |
 | [0287-find-the-duplicate-number](https://github.com/vikranth04/Leetcode---Problems/tree/master/0287-find-the-duplicate-number) |
+| [0567-permutation-in-string](https://github.com/vikranth04/Leetcode---Problems/tree/master/0567-permutation-in-string) |
 ## Pigeonhole Principle
 |  |
 | ------- |
