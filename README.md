@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/vikranth04/Leetcode---Problems/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/vikranth04/Leetcode---Problems/tree/master/0303-range-sum-query-immutable) |
 | [0410-split-array-largest-sum](https://github.com/vikranth04/Leetcode---Problems/tree/master/0410-split-array-largest-sum) |
+| [0496-next-greater-element-i](https://github.com/vikranth04/Leetcode---Problems/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/vikranth04/Leetcode---Problems/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/vikranth04/Leetcode---Problems/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/vikranth04/Leetcode---Problems/tree/master/0560-subarray-sum-equals-k) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/vikranth04/Leetcode---Problems/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/vikranth04/Leetcode---Problems/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/vikranth04/Leetcode---Problems/tree/master/0242-valid-anagram) |
+| [0496-next-greater-element-i](https://github.com/vikranth04/Leetcode---Problems/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/vikranth04/Leetcode---Problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/vikranth04/Leetcode---Problems/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/vikranth04/Leetcode---Problems/tree/master/0567-permutation-in-string) |
@@ -137,10 +139,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/vikranth04/Leetcode---Problems/tree/master/0020-valid-parentheses) |
+| [0496-next-greater-element-i](https://github.com/vikranth04/Leetcode---Problems/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/vikranth04/Leetcode---Problems/tree/master/0739-daily-temperatures) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/vikranth04/Leetcode---Problems/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/vikranth04/Leetcode---Problems/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
