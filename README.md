@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/vikranth04/Leetcode---Problems/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/vikranth04/Leetcode---Problems/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/vikranth04/Leetcode---Problems/tree/master/0875-koko-eating-bananas) |
+| [0994-rotting-oranges](https://github.com/vikranth04/Leetcode---Problems/tree/master/0994-rotting-oranges) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/vikranth04/Leetcode---Problems/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/vikranth04/Leetcode---Problems/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/vikranth04/Leetcode---Problems/tree/master/1480-running-sum-of-1d-array) |
@@ -171,4 +172,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/vikranth04/Leetcode---Problems/tree/master/0703-kth-largest-element-in-a-stream) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/vikranth04/Leetcode---Problems/tree/master/0994-rotting-oranges) |
+## Matrix
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/vikranth04/Leetcode---Problems/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
