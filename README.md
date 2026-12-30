@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/vikranth04/Leetcode---Problems/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/vikranth04/Leetcode---Problems/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/vikranth04/Leetcode---Problems/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/vikranth04/Leetcode---Problems/tree/master/0242-valid-anagram) |
 | [0567-permutation-in-string](https://github.com/vikranth04/Leetcode---Problems/tree/master/0567-permutation-in-string) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/vikranth04/Leetcode---Problems/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/vikranth04/Leetcode---Problems/tree/master/0042-trapping-rain-water) |
 | [0410-split-array-largest-sum](https://github.com/vikranth04/Leetcode---Problems/tree/master/0410-split-array-largest-sum) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/vikranth04/Leetcode---Problems/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/vikranth04/Leetcode---Problems/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/vikranth04/Leetcode---Problems/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/vikranth04/Leetcode---Problems/tree/master/0042-trapping-rain-water) |
 | [0225-implement-stack-using-queues](https://github.com/vikranth04/Leetcode---Problems/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/vikranth04/Leetcode---Problems/tree/master/0232-implement-queue-using-stacks) |
@@ -161,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/vikranth04/Leetcode---Problems/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/vikranth04/Leetcode---Problems/tree/master/0032-longest-valid-parentheses) |
 ## Tree
 |  |
 | ------- |
